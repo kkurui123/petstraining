@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PawsCare — Pet Training & Veterinary Care</title>
+<meta name="description" content="Book trusted pet training and veterinary appointments in the USA. Puppy classes, behavior training, wellness exams, vaccinations, and more.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a href="#home" class="logo">🐾 PawsCare</a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#veterinary">Veterinary</a>
+      <a href="#training">Training</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <button class="btn btn-primary" onclick="openBooking()">Book appointment</button>
+  </div>
+</header>
+
+<section id="home" class="hero">
+  <div class="container hero-grid">
+    <div>
+      <p class="eyebrow">Trusted care for pets across the USA</p>
+      <h1>Expert veterinary care and positive pet training</h1>
+      <p>Request wellness visits, vaccinations, behavior consultations, puppy classes, and private training sessions. We will contact you on WhatsApp to confirm your appointment and arrange payment.</p>
+      <div class="hero-actions">
+        <button class="btn btn-primary" onclick="openBooking('veterinary')">Book veterinary visit</button>
+        <button class="btn btn-outline" onclick="openBooking('training')">Book training</button>
+      </div>
+      <div class="trust-row">
+        <span>⭐ Licensed veterinary team</span>
+        <span>🐕 Positive-reinforcement training</span>
+        <span>💬 WhatsApp booking</span>
+      </div>
+    </div>
+    <div class="hero-card">
+      <h3>Need urgent care?</h3>
+      <p>If your pet has trouble breathing, collapse, seizures, severe bleeding, poisoning, or major trauma, call an emergency veterinary hospital immediately.</p>
+      <a class="btn btn-danger" href="tel:+18005550199">Call emergency line</a>
+      <p class="small">This website does not replace emergency veterinary care.</p>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="section">
+  <div class="container">
+    <h2>Services</h2>
+    <p class="section-sub">Choose the care your pet needs. Submit a booking request and we will confirm it on WhatsApp.</p>
+    <div class="cards">
+      <article class="card">
+        <h3>Wellness exam</h3>
+        <p>Annual health checks, weight review, nutrition advice, and preventive-care planning.</p>
+        <p class="price">From $75</p>
+        <button class="btn btn-outline" onclick="openBooking('veterinary')">Book</button>
+      </article>
+      <article class="card">
+        <h3>Vaccinations</h3>
+        <p>Rabies, distemper, parvovirus, feline vaccines, and puppy or kitten vaccine series.</p>
+        <p class="price">From $35</p>
+        <button class="btn btn-outline" onclick="openBooking('veterinary')">Book</button>
+      </article>
+      <article class="card">
+        <h3>Sick visit</h3>
+        <p>Examination for vomiting, diarrhea, limping, skin issues, ear infections, and other concerns.</p>
+        <p class="price">From $95</p>
+        <button class="btn btn-outline" onclick="openBooking('veterinary')">Book</button>
+      </article>
+      <article class="card">
+        <h3>Puppy &amp; kitten classes</h3>
+        <p>Socialization, basic cues, house-training support, and confidence building.</p>
+        <p class="price">$180 / 6 weeks</p>
+        <button class="btn btn-outline" onclick="openBooking('training')">Enroll</button>
+      </article>
+      <article class="card">
+        <h3>Basic obedience</h3>
+        <p>Sit, stay, recall, leash walking, crate training, and everyday manners.</p>
+        <p class="price">From $120</p>
+        <button class="btn btn-outline" onclick="openBooking('training')">Book</button>
+      </article>
+      <article class="card">
+        <h3>Behavior consultation</h3>
+        <p>Personalized support for barking, anxiety, reactivity, pulling, and household behavior issues.</p>
+        <p class="price">From $150</p>
+        <button class="btn btn-outline" onclick="openBooking('training')">Book</button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="veterinary" class="section alt">
+  <div class="container split">
+    <div>
+      <h2>Veterinary care</h2>
+      <p>Our veterinary team provides preventive care, diagnostics, treatment planning, and follow-up support. Medical services are provided by licensed veterinarians according to applicable state requirements.</p>
+      <ul class="checklist">
+        <li>Preventive exams and vaccinations</li>
+        <li>Sick-pet examinations</li>
+        <li>Dental consultations</li>
+        <li>Diagnostic referrals</li>
+        <li>Prescription refills, subject to veterinary approval</li>
+      </ul>
+      <button class="btn btn-primary" onclick="openBooking('veterinary')">Book veterinary appointment</button>
+    </div>
+    <div class="info-box">
+      <h3>Before your visit</h3>
+      <p>Bring prior medical records, current medication details, and any vaccination history. For telehealth, a valid veterinarian-client-patient relationship and state-specific rules may apply.</p>
+    </div>
+  </div>
+</section>
+
+<section id="training" class="section">
+  <div class="container split">
+    <div>
+      <h2>Pet training</h2>
+      <p>We use reward-based, force-free methods to build confidence, communication, and reliable everyday behavior.</p>
+      <ul class="checklist">
+        <li>Puppy socialization and foundations</li>
+        <li>Basic obedience and leash skills</li>
+        <li>Separation-anxiety support</li>
+        <li>Reactivity and confidence building</li>
+        <li>Private in-home or virtual sessions</li>
+      </ul>
+      <button class="btn btn-primary" onclick="openBooking('training')">Book training session</button>
+    </div>
+    <div class="info-box">
+      <h3>How training works</h3>
+      <p>Start with a 45-minute evaluation. Your trainer will assess your pet’s needs, set goals, and recommend group classes or private sessions.</p>
+    </div>
+  </div>
+</section>
+
+<section id="team" class="section alt">
+  <div class="container">
+    <h2>Meet the team</h2>
+    <div class="cards three">
+      <article class="card center">
+        <div class="avatar">DVM</div>
+        <h3>Dr. Johnson </h3>
+        <p>Veterinarian</p>
+      </article>
+      <article class="card center">
+        <div class="avatar">RVT</div>
+        <h3>Timothy Comfront</h3>
+        <p>Veterinary Technician</p>
+      </article>
+      <article class="card center">
+        <div class="avatar">CTC</div>
+        <h3>Paul johns</h3>
+        <p>Certified Pet Trainer</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="section">
+  <div class="container narrow">
+    <h2>Frequently asked questions</h2>
+    <details><summary>How do I book an appointment?</summary><p>Complete the booking form and tap “Send booking on WhatsApp.” Your request will open WhatsApp with all details ready to send to our team.</p></details>
+    <details><summary>How is payment handled?</summary><p>Payment is discussed and arranged directly through WhatsApp after we confirm availability and the final service price.</p></details>
+    <details><summary>Do I need an account?</summary><p>No. You can submit a booking request without creating an account.</p></details>
+    <details><summary>Can you treat emergencies online?</summary><p>No. For emergencies, contact an emergency veterinary hospital immediately or call the number shown on this page.</p></details>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h3>PawsCare</h3>
+      <p>Compassionate veterinary care and positive pet training.</p>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p>123 Pet Care Ave<br>United States</p>
+      <p><a href="tel:+254 105097803">254105097803</a></p>
+      <p><a href="https://wa.me/254105097803" target="_blank" rel="noopener">WhatsApp us</a></p>
+    </div>
+    <div>
+      <h4>Legal</h4>
+      <p><a href="#">Privacy Policy</a><br><a href="#">Terms of Service</a><br><a href="#">Cancellation Policy</a></p>
+    </div>
+  </div>
+  <p class="copyright">© 2026 PawsCare. All rights reserved.</p>
+</footer>
+
+<div id="bookingModal" class="modal" aria-hidden="true">
+  <div class="modal-box">
+    <button class="close" onclick="closeBooking()" aria-label="Close">×</button>
+    <h2>Book an appointment</h2>
+    <form id="bookingForm">
+      <label>Service type
+        <select id="serviceType" required>
+          <option value="veterinary">Veterinary care</option>
+          <option value="training">Pet training</option>
+        </select>
+      </label>
+      <label>Service
+        <select id="service" required>
+          <option>Wellness exam</option>
+          <option>Vaccination</option>
+          <option>Sick visit</option>
+          <option>Puppy class</option>
+          <option>Basic obedience</option>
+          <option>Behavior consultation</option>
+        </select>
+      </label>
+      <label>Pet name<input id="petName" required placeholder="Buddy"></label>
+      <label>Pet type
+        <select id="petType" required>
+          <option>Dog</option><option>Cat</option><option>Other</option>
+        </select>
+      </label>
+      <label>Preferred date<input id="date" type="date" required></label>
+      <label>Preferred time
+        <select id="time" required>
+          <option>9:00 AM</option><option>10:00 AM</option><option>11:00 AM</option>
+          <option>1:00 PM</option><option>2:00 PM</option><option>3:00 PM</option>
+        </select>
+      </label>
+      <label>Your name<input id="ownerName" required placeholder="Jane Smith"></label>
+      <label>Your WhatsApp number<input id="whatsapp" type="tel" required placeholder="+1 555 123 4567"></label>
+      <label>Email<input id="email" type="email" placeholder="you@email.com"></label>
+      <label>Notes<textarea id="notes" placeholder="Tell us about your pet or training goal"></textarea></label>
+      <label class="consent"><input type="checkbox" required> I agree to be contacted on WhatsApp about this booking and accept the terms and cancellation policy.</label>
+      <button type="submit" class="btn btn-primary full">Send booking on WhatsApp</button>
+      <p class="small">No online payment is required now. We will discuss payment and confirm the appointment on WhatsApp.</p>
+    </form>
+    <div id="successMessage" class="success hidden">
+      <h3>✅ WhatsApp ready</h3>
+      <p>If WhatsApp did not open automatically, tap the WhatsApp button below to send your booking request.</p>
+      <a id="whatsappLink" class="btn btn-primary full" href="#" target="_blank" rel="noopener">Open WhatsApp</a>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
